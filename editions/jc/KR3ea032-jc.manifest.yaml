@@ -31,7 +31,8 @@ assets:
   - {seq: 12, filename: KR3ea032_012-jc.yaml, hash: 'sha256:f6664ff524dced1bbde17edd126a527c6de63e8abc8caedb1a366726e975a8a5'}
   - {seq: 0, filename: KR3ea032_000-jc.yaml, hash: 'sha256:b5351317c6010554a8452179162387e28dd9b1f364d332e8ae09a95c745aad94'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ea032_001-jc.markers.yaml, hash: 'sha256:c25be142aab1b83f3f7dc0d826beb5faabb2c00db921d97f4e95c4f24ae1afa9'}
+  - {seq: 0, role: markers, filename: assets/KR3ea032_000-jc.markers.yaml, hash: 'sha256:e673522cd6f66e5d976dda24f56d17f14f2383439dba2033340a490255bbce56'}
+  - {seq: 1, role: markers, filename: assets/KR3ea032_001-jc.markers.yaml, hash: 'sha256:d0a58917675afa2b62ae999fbe7bbec706fb52ffba52006aa42458e46699f5d7'}
   - {seq: 2, role: markers, filename: assets/KR3ea032_002-jc.markers.yaml, hash: 'sha256:14384bec3c4b2fcf855147c83cfa544d7e70097ef40f5ddc598a222b45e0adbe'}
   - {seq: 3, role: markers, filename: assets/KR3ea032_003-jc.markers.yaml, hash: 'sha256:7d05f627762e4516c93027a7ff208bfd31a5343bdc9354b3df6eb12ada6b5e9c'}
   - {seq: 4, role: markers, filename: assets/KR3ea032_004-jc.markers.yaml, hash: 'sha256:c537d9c0ab5ed3cd2b0bd03b58ef787dcf4e1d5400eced85de87d9c083d9715b'}
@@ -43,7 +44,6 @@ assets:
   - {seq: 10, role: markers, filename: assets/KR3ea032_010-jc.markers.yaml, hash: 'sha256:91a3cc3ee521468d66f59b19f336600eab47ef2bef341ba74f7c1df71a78e7a5'}
   - {seq: 11, role: markers, filename: assets/KR3ea032_011-jc.markers.yaml, hash: 'sha256:0ba90566f417f0ee2101b0e60b6c198d1b64e1e1c3cd0f2d89f47ac5fdff378c'}
   - {seq: 12, role: markers, filename: assets/KR3ea032_012-jc.markers.yaml, hash: 'sha256:eaeca11c346493a4b726e5de24d843c1082a85a41710f27ade4688e7a60dbb40'}
-  - {seq: 0, role: markers, filename: assets/KR3ea032_000-jc.markers.yaml, hash: 'sha256:e673522cd6f66e5d976dda24f56d17f14f2383439dba2033340a490255bbce56'}
 table_of_contents:
 - ref:
     seq: 1
@@ -985,4 +985,4 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:7a587d7719dc5d5e5a33f80fa314fffa3e1eb3f640c1b2c72f65e4769bc20252
+hash: sha256:144a65873015510268eb5ece8448b8b38cd548fa9ec7648d4aaabd5468230792
